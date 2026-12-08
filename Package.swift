@@ -13,7 +13,7 @@ let package = Package(
             targets: ["UqudoDAWrapper"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/shield-ai-technology/shield-ptr-spm.git", exact: "2.1.0"),
+        .package(url: "https://github.com/shield-ai-technology/shield-ptr-spm.git", exact: "2.3.0"),
     ],
     targets: [
         .target(
@@ -26,8 +26,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "UqudoDA",
-            url: "https://rm2.dev.uqudo.io/repository/uqudo-public/io/uqudo/sdk/iOS-UqudoDA/1.0.0-prev/iOS-UqudoDA-1.0.0-prev.zip",
-            checksum: "05ea2e1547f47884bb719d390c7b9df25ff16bd20c946a9fa431be45d60fb97f"
+            url: "https://rm.dev.uqudo.io/repository/uqudo-public/io/uqudo/sdk/iOS-UqudoDA/1.0.0/iOS-UqudoDA-1.0.0.zip",
+            checksum: "f73ecee749a49843913e304bc7f6c05ec45e719f0654ccc3f7237e8e2fc12dde"
         )
     ]
 )
